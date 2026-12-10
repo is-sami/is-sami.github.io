@@ -17,4 +17,4 @@ I'm interested in Operation Research.
 - GitHub: [github.com/is-sami](https://github.com/is-sami)
 
 <!-- To add a CV: put cv.pdf in this folder, then uncomment the line below. -->
-<!-- [Download my CV (PDF)](cv.pdf) -->
+[Download my CV](cv.pdf)
