@@ -3,17 +3,17 @@ title: "About"
 toc: false
 ---
 
-I'm a PhD student in *[your department]* at *[your university]*.
-I'm interested in *[a sentence about what you work on]*.
+I'm a PhD student in Systems Engineering at Missouri University of Science and Technology.
+I'm interested in Operation Research.
 
 ## Education
 
-- PhD, *[Field]*, *[University]* (in progress)
-- *[Previous degree]*, *[University]*, *[Year]*
+- PhD, Systems Engineering, Missouri University of Science and Technology *(in progress)*
+- Bachelor's in Industrial Engineering, Missouri University of Science and Technology, *[2018]*
 
 ## Contact
 
-- Email: *[your email]*
+- Email: *sapmn@mst.edu*
 - GitHub: [github.com/is-sami](https://github.com/is-sami)
 
 <!-- To add a CV: put cv.pdf in this folder, then uncomment the line below. -->
