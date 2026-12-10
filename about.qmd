@@ -1,0 +1,20 @@
+---
+title: "About"
+toc: false
+---
+
+I'm a PhD student in *[your department]* at *[your university]*.
+I'm interested in *[a sentence about what you work on]*.
+
+## Education
+
+- PhD, *[Field]*, *[University]* (in progress)
+- *[Previous degree]*, *[University]*, *[Year]*
+
+## Contact
+
+- Email: *[your email]*
+- GitHub: [github.com/is-sami](https://github.com/is-sami)
+
+<!-- To add a CV: put cv.pdf in this folder, then uncomment the line below. -->
+<!-- [Download my CV (PDF)](cv.pdf) -->

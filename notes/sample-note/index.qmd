@@ -1,0 +1,33 @@
+---
+title: "The Basel Problem"
+description: "Why does 1 + 1/4 + 1/9 + ... equal π²/6? A sample note."
+date: 2026-12-10
+categories: [analysis, series]
+---
+
+This is a **sample note** showing how math looks on the site.
+
+## Problem
+
+Show that
+$$
+\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}.
+$$
+
+## Solution sketch
+
+Consider $f(x) = x^2$ on $[-\pi, \pi]$. Its Fourier series is
+$$
+x^2 = \frac{\pi^2}{3} + 4 \sum_{n=1}^{\infty} \frac{(-1)^n}{n^2} \cos(nx).
+$$
+
+Setting $x = \pi$, and using $\cos(n\pi) = (-1)^n$, gives
+$$
+\pi^2 = \frac{\pi^2}{3} + 4 \sum_{n=1}^{\infty} \frac{1}{n^2},
+$$
+so $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}$. $\blacksquare$
+
+## Why I found it interesting
+
+A question about adding up whole numbers is answered by $\pi$, which
+comes from circles.

@@ -1,0 +1,11 @@
+---
+title: "Notes"
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+toc: false
+---
+
+Worked problems and short notes I found interesting.

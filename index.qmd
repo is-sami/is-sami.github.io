@@ -1,0 +1,11 @@
+---
+title: "Hi, I'm Bharat"
+toc: false
+---
+
+I'm a PhD student. This is where I share projects I'm working on and
+problems I found interesting along the way.
+
+- **[Projects](projects/index.qmd):** things I've built or explored, often with code.
+- **[Notes](notes/index.qmd):** worked problems and short write-ups, with math.
+- **[About](about.qmd):** a bit about me and my CV.
