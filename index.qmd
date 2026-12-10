@@ -1,10 +1,9 @@
 ---
-title: "Hi, I'm Bharat"
+title: "Hi, I'm Sami"
 toc: false
 ---
 
-I'm a PhD student. This is where I share projects I'm working on and
-problems I found interesting along the way.
+I'm a graduate student. This is where I share projects that I find interesting.
 
 - **[Projects](projects/index.qmd):** things I've built or explored, often with code.
 - **[Notes](notes/index.qmd):** worked problems and short write-ups, with math.
